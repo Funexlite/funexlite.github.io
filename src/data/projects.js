@@ -2,17 +2,19 @@ import weatherSnap from "../assets/projects/weatherapp.png";
 import todoSnap from "../assets/projects/todoapp.png";
 import expenseSnap from "../assets/projects/expense-tracker-app.png";
 import paragonColSnap from "../assets/projects/paragon-college.png";
+import kovaSnap from "../assets/projects/kovamart.png";
+import devPrintSnap from "../assets/projects/dev-print.png";
 
 export const projects = [
   {
-    id: "weather-app",
-    title: "Weather App",
+    id: "dev-print",
+    title: "Dev-print",
     description:
-      "Search any city and see current conditions. Handles loading, empty and error states, using little css.",
-    image: weatherSnap,
-    tags: ["HTML", "CSS", "JavaScript", "REST API"],
+      "GitHub profile finder using the GitHub API, with repos, top languages, and a chart. Shows API data presented as a dashboard.",
+    image: devPrintSnap,
+    tags: ["HTML", "CSS", "JavaScript", "React", "TailwindCSS", "API"],
     liveUrl: "",
-    repoUrl: "https://github.com/Funexlite/weather-app",
+    repoUrl: "https://github.com/Funexlite/dev-print",
   },
   {
     id: "todo-app",
@@ -43,5 +45,25 @@ export const projects = [
     tags: ["HTML", "CSS", "JavaScript", "Wordpress"],
     liveUrl: "https://paragoncolleges.com",
     repoUrl: "",
+  },
+  {
+    id: "kova-mart",
+    title: "Kovamart",
+    description:
+      "A two-page online store built with React and TailwindCSS, and Products loaded from the Fake Store API",
+    image: kovaSnap,
+    tags: ["HTML", "CSS", "JavaScript", "React", "TailwindCSS", "API"],
+    liveUrl: "",
+    repoUrl: "https://github.com/Funexlite/kovamart",
+  },
+  {
+    id: "weather-app",
+    title: "Weather App",
+    description:
+      "Search any city and see current conditions. Handles loading, empty and error states, using little css.",
+    image: weatherSnap,
+    tags: ["HTML", "CSS", "JavaScript", "REST API"],
+    liveUrl: "",
+    repoUrl: "https://github.com/Funexlite/weather-app",
   },
 ];
