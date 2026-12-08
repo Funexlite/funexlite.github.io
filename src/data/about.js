@@ -9,7 +9,7 @@ export const about = {
   ],
 
   paragraphs: [
-    "I earned a certificate in Full Stack Web Development, then it had been a few years, so I started again properly: JavaScript, React and TypeScript, with a new project at every step.",
+    "I earned a certificate in Full Stack Web Development, then it had been a while, so I started again properly: JavaScript, React and TypeScript, with a new project at every step.",
     "I am currently studying C++ as I aim to be a Full Stack Web and Software Developer. I'm looking for a team where I can keep learning while solving real world problems.",
   ],
 
