@@ -4,6 +4,7 @@ import expenseSnap from "../assets/projects/expense-tracker-app.png";
 import paragonColSnap from "../assets/projects/paragon-college.png";
 import kovaSnap from "../assets/projects/kovamart.png";
 import devPrintSnap from "../assets/projects/dev-print.png";
+import hireFlowSnap from "../assets/projects/hireflow.png"
 
 export const projects = [
   {
@@ -17,11 +18,20 @@ export const projects = [
     repoUrl: "https://github.com/Funexlite/dev-print",
   },
   {
+    id: "HireFlow",
+    title: "HireFlow: Job Tracker",
+    description: "A full stack job application tracker with login, a status pipeline, filters and history.",
+    image: hireFlowSnap,
+    tags: ["Next.js", "TypeScript", "Express", "PostgreSQL", "Docker", "Vercel"],
+    liveUrl: "https://job-tracker-web-blush.vercel.app",
+    repoUrl: "https://github.com/Funexlite/job-tracker-web",
+  },
+  {
     id: "todo-app",
     title: "To-Do App",
     description:
       "Add, complete and delete tasks, filter by status, and keep them saved between visits.",
-    image: todoSnap, 
+    image: todoSnap,
     tags: ["HTML", "CSS", "JavaScript", "localStorage"],
     liveUrl: "",
     repoUrl: "https://github.com/Funexlite/todo-app",
